@@ -1,0 +1,46 @@
+{
+  "description": "Method-of-moments Gamma fits to UR10e motion timing measured in RoboDK at real-time simulation speed (3 runs, 300 samples per segment)",
+  "source_files": [
+    "robodk_motion_times_run1.json",
+    "robodk_motion_times_run2.json",
+    "robodk_motion_times_run3.json"
+  ],
+  "segments": {
+    "Approach": {
+      "n_samples": 300,
+      "mean": 0.5108571679991049,
+      "std": 0.008546980997452587,
+      "min": 0.48900840000715107,
+      "max": 0.5441925000632182,
+      "alpha": 3572.5104365037537,
+      "scale": 0.00014299669016476168
+    },
+    "Grasp": {
+      "n_samples": 300,
+      "mean": 0.3658094133308623,
+      "std": 0.007424862424693531,
+      "min": 0.3490971999708563,
+      "max": 0.3840974000049755,
+      "alpha": 2427.352962194213,
+      "scale": 0.0001507030164250146
+    },
+    "Extract": {
+      "n_samples": 300,
+      "mean": 0.23271911700333778,
+      "std": 0.007594255129624935,
+      "min": 0.21606240002438426,
+      "max": 0.2503593999426812,
+      "alpha": 939.0608921329203,
+      "scale": 0.00024782111464013274
+    },
+    "Retract": {
+      "n_samples": 300,
+      "mean": 0.3582171030028258,
+      "std": 0.007743849746741117,
+      "min": 0.3384863999672234,
+      "max": 0.3756459999131039,
+      "alpha": 2139.8276697770043,
+      "scale": 0.0001674046504128794
+    }
+  }
+}

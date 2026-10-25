@@ -1,0 +1,26 @@
+{
+  "r_max=0": {
+    "intervention_sigma_0.20": 0.61388,
+    "intervention_sigma_0.998": 0.41553,
+    "intervention_reduction_points": 19.834999999999997,
+    "cycle_time_reduction_s": 64.69319032781542
+  },
+  "r_max=1": {
+    "intervention_sigma_0.20": 0.28229,
+    "intervention_sigma_0.998": 0.05385,
+    "intervention_reduction_points": 22.843999999999998,
+    "cycle_time_reduction_s": 48.49763535621179
+  },
+  "r_max=2": {
+    "intervention_sigma_0.20": 0.16498,
+    "intervention_sigma_0.998": 0.00601,
+    "intervention_reduction_points": 15.897,
+    "cycle_time_reduction_s": 31.681983757400992
+  },
+  "r_max=3": {
+    "intervention_sigma_0.20": 0.10148,
+    "intervention_sigma_0.998": 0.0008,
+    "intervention_reduction_points": 10.068000000000001,
+    "cycle_time_reduction_s": 20.06206914702988
+  }
+}

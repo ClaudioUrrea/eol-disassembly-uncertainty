@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Simulation code, RoboDK motion-timing measurements and sensitivity-analysis results for a stochastic model of end-of-life uncertainty in human-robot disassembly cells"
+authors:
+  - family-names: Urrea
+    given-names: Claudio
+    orcid: "https://orcid.org/0000-0001-7197-8928"
+    affiliation: "University of Santiago of Chile"
+version: "1.0"
+date-released: "2026-10-24"
+doi: "10.6084/m9.figshare.34028541"
+repository-code: "https://github.com/ClaudioUrrea/eol-disassembly-uncertainty"
+license: MIT
+keywords:
+  - robotic disassembly
+  - human-robot collaboration
+  - end-of-life uncertainty
+  - Sobol sensitivity analysis
+  - stochastic simulation
+  - closed-form design frontier
+  - RoboDK

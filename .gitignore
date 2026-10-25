@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+robodk/_mesh_cache/
+*.rdk
+.DS_Store
