@@ -1,17 +1,19 @@
 # eol-disassembly-uncertainty
 
-Code and data for the article **"End-of-Life Uncertainty and Inspection Accuracy in Human–Robot Disassembly Cells: A Stochastic Systems Model with Variance-Based Sensitivity Analysis"** (C. Urrea, University of Santiago of Chile; submitted to *Systems*, MDPI).
+Code and data for the manuscript **"End-of-Life Uncertainty and Inspection Accuracy in Human–Robot Disassembly Cells: A Stochastic Systems Model with Variance-Based Sensitivity Analysis"** (C. Urrea, University of Santiago of Chile).
 
-Archived release (Figshare): https://doi.org/10.6084/m9.figshare.34028541
+Archived release (Figshare, version 2): https://doi.org/10.6084/m9.figshare.34028541.v2
+
+A later model, with new code and data, is at https://github.com/ClaudioUrrea/ev-pack-fastener-retry (https://doi.org/10.6084/m9.figshare.34028541.v3).
 
 ## Contents
 
 | Folder | Content |
 |---|---|
-| `python_twin/` | Reference implementation of the stochastic discrete-event cell model (`simulate_cell.py`); closed-form expectations and design frontier, Eqs. (1)–(5) of the article, with their comparison against the simulation (`analytic_model.py` → `analytic_check.json`); the five verification checks (`verify_model.py`); Saltelli/Jansen Sobol analysis with bootstrap confidence intervals (`run_sobol.py`); the full pipeline (`run_all.py` → `results.json`); the inspection × retry-budget check (`interaction_check.py` → `interaction_check.json`); figure scripts (`make_figures.py`, `palatino_style.py`). |
+| `python_twin/` | Reference implementation of the stochastic discrete-event cell model (`simulate_cell.py`); closed-form expectations and design frontier, Eqs. (1)–(5) of the manuscript, with their comparison against the simulation (`analytic_model.py` → `analytic_check.json`); the five verification checks (`verify_model.py`); Saltelli/Jansen Sobol analysis with bootstrap confidence intervals (`run_sobol.py`); the full pipeline (`run_all.py` → `results.json`); the inspection × retry-budget check (`interaction_check.py` → `interaction_check.json`); figure scripts (`make_figures.py`, `palatino_style.py`). |
 | `matlab/` | Independent MATLAB R2026b implementation: `simulateCell.m`, `verifyModel.m`, `runMonteCarlo.m`, `runSobol.m` (sobolset, Matoušek affine–Owen scrambling, `parfor`, common random numbers), `designFrontier.m`, `validateLiterature.m`, `params_baseline.m`, and `runCrossCheck.m`, which runs all of them and writes `matlab_crosscheck.json` (included, with its log). |
 | `robodk/` | RoboDK 5.9.2 scripts: `build_cell_station.py` (builds `cell_station_disassembly.rdk`), `extract_motion_times.py` (UR10e segment timing at real-time simulation speed), `fit_motion_distributions.py` (method-of-moments Gamma fits → `motion_distribution_fits.json`), `make_motion_timing_figure.py`, `annotate_robodk_figure.py`; raw measurements in `data/` (3 runs × 5 joints × 20 repetitions × 4 segments = 1200 samples); source screenshot in `screenshots/`. |
-| `figures/` | The five figures of the article (600 dpi). |
+| `figures/` | The five figures of the manuscript (600 dpi). |
 
 ## Reproducing the results
 
