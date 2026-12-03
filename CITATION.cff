@@ -8,7 +8,7 @@ authors:
     affiliation: "University of Santiago of Chile"
 version: "1.0"
 date-released: "2026-10-24"
-doi: "10.6084/m9.figshare.34028541"
+doi: "10.6084/m9.figshare.34028541.v2"
 repository-code: "https://github.com/ClaudioUrrea/eol-disassembly-uncertainty"
 license: MIT
 keywords:
